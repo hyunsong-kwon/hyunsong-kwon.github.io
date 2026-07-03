@@ -21,7 +21,7 @@ nav_order: 1
     
       <p>Hello 😃</p>
     <p>
-    I am a Ph.D. student in the Lifelike Avatar &amp; Agent Laboratory at KAIST, advised by Prof. Sung-Hee Lee.<br>
+    I am a Ph.D. student in the Lifelike Avatar &amp; Agent Laboratory at KAIST, advised by Prof. Sung-Hee Lee.
     My research sits at the intersection of Visual Computing (Computer Vision & Graphics), Digital Garments, and Robotic Manipulation — specifically, how we represent and understand garments computationally, and how that understanding can help robots handle the complex, deformable objects we wear every day.<br>
     Always happy to connect with others working on garments, robotics, or 3D vision — feel free to reach out!
     </p>    
