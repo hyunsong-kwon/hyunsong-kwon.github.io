@@ -5,9 +5,9 @@ permalink: /
 nav: False
 nav_order: 1
 ---
-
+ 
 <div class="custom-hero">
-  <p class="hero-eyebrow">Digital Garments   |   Graphics   |   Robotics</p>
+  <p class="hero-eyebrow">Digital Garments | Visual Computing | Robotics/p>
   <h1 class="hero-name">HYUN-SONG KWON</h1>
   <p class="hero-subtitle">Ph.D. Student from KAIST.</p>
 </div>
@@ -21,7 +21,9 @@ nav_order: 1
     
       <p>Hello 😃</p>
     <p>
-      I am a Ph.D. student in the Lifelike Avatar &amp; Agent Laboratory at KAIST, advised by Prof. Sung-Hee Lee. My research centers on digital garments — how different pieces of garments can be represented, matched, and manipulated. I am particularly interested in garment correspondence and robotic manipulation of deformable objects.
+    I am a Ph.D. student in the Lifelike Avatar &amp; Agent Laboratory at KAIST, advised by Prof. Sung-Hee Lee.
+    My research sits at the intersection of Visual Computing (Computer Vision & Graphics), Digital Garments, and Robotic Manipulation — specifically, how we represent and understand garments computationally, and how that understanding can help robots handle the complex, deformable objects we wear every day.
+    Always happy to connect with others working on garments, robotics, or 3D vision — feel free to reach out!
     </p>    
     
 
