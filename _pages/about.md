@@ -1,6 +1,6 @@
 ---
 layout: page
-title: about
+title: About
 permalink: /
 nav: False
 nav_order: 1

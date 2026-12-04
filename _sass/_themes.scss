@@ -258,3 +258,237 @@
 #light-toggle {
   margin-left: 1.7rem;
 }
+
+// ============================================
+// CV 페이지 디자인 (dk-jang.github.io/cv 스타일 참고)
+// 섹션 박스(회색 카드) 제거 → 얇은 구분선 + 넉넉한 여백 + 타이포 정리
+// ============================================
+
+// 섹션: 회색 박스 제거하고 아래쪽 얇은 선으로만 구분
+.cv .card {
+  background-color: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 0 0 1.5rem 0 !important;
+  margin: 0 0 1.5rem 0 !important;
+  border-bottom: 1px solid var(--global-divider-color) !important;
+}
+
+.cv .card:last-child {
+  border-bottom: none !important;
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+// 섹션 제목 (Contact Information, Professional Summary 등)
+.cv .card-title {
+  font-size: 1.3rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.01em;
+  color: var(--global-text-color) !important;
+  margin-bottom: 0.9rem !important;
+}
+
+// 리스트 항목: 박스/테두리/선 전부 제거, 간격 정리
+.cv .list-group-item {
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0.3rem 0 1rem 0 !important;
+}
+
+// 날짜 박스 주변의 표 선(table-cv) 제거
+.cv table.table-cv,
+.cv table.table-cv tr,
+.cv table.table-cv td,
+.cv .date-column table,
+.cv .date-column td {
+  border: none !important;
+  border-collapse: collapse !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+
+// 왼쪽 검정 점(불릿) 기본 제거 (Projects / Technical Skills 는 아래에서 다시 켬)
+.cv ul {
+  list-style: none !important;
+}
+.cv ul.items {
+  padding-left: 0 !important;
+}
+.cv ul.subitems {
+  padding-left: 1.1rem !important;
+}
+
+// 오른쪽 내용(제목·소속 등)을 날짜 쪽으로 더 붙임
+.cv .ml-md-4 {
+  margin-left: 0.6rem !important;
+}
+
+// 날짜 컬럼: 날짜가 여유있게 들어가도록 폭 확보 + 제목 줄과 세로 정렬
+.cv .date-column {
+  min-width: 100px;
+  padding-right: 0.6rem;
+  padding-top: 0.7rem; // 연도 pill 을 제목 줄에 맞춰 더 내림
+}
+// 날짜 pill 을 감싼 표가 위로 당기지 않도록
+.cv .date-column table.table-cv {
+  margin: 0 !important;
+}
+// 날짜: 악센트색 pill(dk-jang 스타일), 글씨 여유있게 + 한 줄 유지
+.cv .badge {
+  display: inline-block;
+  background-color: var(--global-theme-color) !important;
+  color: #fff !important;
+  font-size: 0.72rem !important;
+  font-weight: 700 !important;
+  padding: 0.2rem 0.7rem !important;
+  border-radius: 0.3rem !important;
+  min-width: 0 !important;
+  white-space: nowrap !important;
+  letter-spacing: 0.03em;
+  line-height: 1.2 !important;
+  text-align: center !important;
+}
+
+// 왼쪽 목차(TOC) 항목 간 간격
+.toc-sidebar li {
+  margin-bottom: 0.4rem;
+}
+.toc-sidebar .toc-link {
+  padding-top: 0.22rem !important;
+  padding-bottom: 0.22rem !important;
+}
+
+// 엔트리 제목 (학위 / 직책 / 프로젝트명 / 논문 제목)
+.cv h6.title {
+  font-size: 1.05rem !important;
+  font-weight: 700 !important;
+  margin-bottom: 0.15rem;
+  line-height: 1.4;
+}
+
+// 소속 / 기관 / 저널 (제목 아래 보조 줄)
+.cv h6:not(.title) {
+  color: var(--global-text-color-light) !important;
+  font-size: 0.92rem !important;
+  font-weight: 400 !important;
+  font-style: normal;
+}
+
+// 세부 불릿
+.cv ul.items {
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+}
+.cv ul.items > li {
+  margin-bottom: 0.3rem;
+}
+.cv .item {
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+.cv ul.subitems .subitem {
+  font-size: 0.9rem;
+  color: var(--global-text-color-light);
+}
+
+// 일반 텍스트(Contact Information · label/details · Skills 등)
+// 주의: 기본 .card-text 는 white-space:nowrap 이라 긴 줄이 잘림 → 줄바꿈 허용
+.cv .card-text {
+  font-size: 0.95rem !important;
+  line-height: 1.6 !important;
+  white-space: normal !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+}
+.cv .card-text.font-weight-light > div,
+.cv .skill-item,
+.cv .interest-item {
+  padding: 0.25rem 0;
+}
+.cv table.table-cv td {
+  font-size: 0.95rem;
+}
+
+// 상단 "CV" 제목: 굵게 (post-title 은 .cv 바깥이라 :has 로 CV 페이지만 타겟)
+.post-header:has(+ article .cv) .post-title {
+  font-weight: 800 !important;
+  margin-bottom: 0.5rem;
+}
+
+// Projects / Technical Skills 섹션만 왼쪽에 점(불릿) 표시
+// (각 섹션 앞 <a class="anchor" id="..."> 를 인접 형제 선택자로 타겟)
+#projects + .card ul.items {
+  list-style: disc !important;
+  padding-left: 1.2rem !important;
+}
+#projects + .card ul.items > li {
+  margin-bottom: 0.35rem;
+}
+// Publications · Awards 섹션: 왼쪽 연도 파란 사각형을 아래로 내려 오른쪽 제목 줄에 맞춤
+// (연도 배지는 .col-*.text-center > table.table-cv 안의 .badge 구조)
+#publications + .card .row > .text-center {
+  padding-top: 0.8rem !important;
+}
+#awards + .card .row > .text-center {
+  padding-top: 0.5rem !important;
+}
+
+// Work Experience 섹션 글자 크게
+#work-experience + .card .card-text {
+  font-size: 1.05rem !important;
+}
+
+// Technical Skills 는 label/details div 라서 ::before 로 점을 붙임
+#technical-skills + .card .card-text.font-weight-light {
+  position: relative;
+  padding-left: 1.15rem;
+}
+#technical-skills + .card .card-text.font-weight-light::before {
+  content: "•";
+  position: absolute;
+  left: 0.15rem;
+  color: var(--global-text-color);
+}
+
+// ============================================
+// Publications 페이지
+// ============================================
+
+// 논문 제목: 확실히 굵게
+.publications .bibliography li .title {
+  font-weight: 800 !important;
+}
+
+// 링크 버튼(Abs · Bib · DOI · Website 등) 글자 크게 + 여유있는 패딩
+.publications .links a.btn {
+  font-size: 0.82rem !important;
+  padding: 0.28rem 0.65rem !important;
+}
+
+// dbpia 학회 링크 버튼: al-folio 가 "HTML" 로 고정 렌더 → "Paper" 로 표시
+.publications .links a.btn[href*="dbpia.co.kr"] {
+  font-size: 0 !important;
+}
+.publications .links a.btn[href*="dbpia.co.kr"]::after {
+  content: "Paper";
+  font-size: 0.82rem;
+}
+
+// 상단 "publications" 페이지 제목: 굵게 (소문자 유지)
+.post-header:has(+ article .publications) .post-title {
+  font-weight: 800 !important;
+}
+
+// 연도 그룹 헤딩(오른쪽에 표시됨): 굵게 + 어두운 회색
+h2.bibliography {
+  font-weight: 700 !important;
+  color: #4b5563 !important; // 어두운 회색
+}
+
+// 다크모드에서는 밝은 회색으로
+[data-theme="dark"] h2.bibliography {
+  color: #cbd5e1 !important;
+}
