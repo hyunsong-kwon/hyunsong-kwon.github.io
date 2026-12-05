@@ -21,7 +21,6 @@ cv:
     # ---- canonical: education.liquid ----
     Education:
       - institution: Korea Advanced Institute of Science and Technology (KAIST)
-        location: Daejeon, South Korea
         area: Visual Computing
         studyType: Ph.D.
         start_date: 2023
@@ -30,7 +29,6 @@ cv:
           - "Advisor: Prof. Sung-Hee Lee"
 
       - institution: Korea Advanced Institute of Science and Technology (KAIST)
-        location: Daejeon, South Korea
         area: Visual Computing
         studyType: M.S.
         start_date: 2021
@@ -39,7 +37,6 @@ cv:
           - "Advisor: Prof. Sung-Hee Lee"
 
       - institution: Chungnam National University
-        location: Daejeon, South Korea
         area: Computer Science
         studyType: B.S.
         start_date: 2017
@@ -51,28 +48,6 @@ cv:
     Work Experience:
       - label: '<a href="https://www.timedocu.com/" target="_blank" rel="noopener">Researcher, softsangchu inc.</a>'
         details: "2017 - 2020"
-
-    # ---- canonical: publications.liquid ----
-    Publications:
-      - title: Dense Correspondence of Sewing-Pattern Panels via Cage Optimization
-        publisher: "Hyun-Song Kwon, Myeongjin Lee, Seungchan Lim, Sung-Hee Lee — Computers & Graphics, 2026"
-        releaseDate: 2026-01-01
-
-      - title: "DeepIron: Predicting Unwarped Garment Texture from a Single Image"
-        publisher: "Hyun-Song Kwon, Sung-Hee Lee — Eurographics, Short Papers, 2024"
-        releaseDate: 2024-01-02
-
-      - title: Holistic Patient Assessment System using Digital Twin for XR Medical Teleconsultation
-        publisher: "Taeyeon Kim, Hyun-Song Kwon, Kyunghyun Cho, Woontack Woo — Augmented Humans Conference, ACM, 2024"
-        releaseDate: 2024-01-01
-
-      - title: High-Speed People Counting Using Neural Network and Cluster Analysis Based on Infrared Video
-        publisher: "Hyun-Song Kwon, Jong-Whoa Lee, Hogeun Koo, Bum Ju Lee, Young-Kuk Kim — Proc. Summer Annual Conf. of IEIE, pp. 2193-2197, IEIE, 2020"
-        releaseDate: 2020-01-02
-
-      - title: CCTV High-Speed Analysis Algorithm for Real-time Monitoring of Building Access
-        publisher: "Chae Seung-Un, Kwon Hyun-Song, Park Sung-Ryong, Cho Wan-Ho, Kwon Oh-Sung, Lee Jae-Sung — J. Korean Soc. Hazard Mitigation 20.2 (2020), 113-118"
-        releaseDate: 2020-01-01
 
     # ---- canonical: projects.liquid ----
     Projects:
@@ -90,11 +65,6 @@ cv:
         summary: "2023 · Korea Institute of Science and Technology Information"
         highlights:
           - "As a project researcher, participated in reconstructing a 3D garment from the input image (in charge of garment texture)."
-
-    # ---- generic section (label / details) ----
-    Patents:
-      - label: Holistic Patient Diagnosis Method and System Using Digital Twin for Remote Medical Care in Mixed Reality
-        details: "Inventors: Woontack Woo, Tae-Yeon Kim, Hyun-Song Kwon, Kyung-Hyun Cho, Jingyu Park. KOR application number: KR10-2024-0161975 (2024)."
 
     # ---- canonical: awards.liquid ----
     Awards:
@@ -118,21 +88,11 @@ cv:
         date: 2021
 
     # ---- generic section (label / details) ----
-    Technical Skills:
-      - label: Programming Languages
-        details: "Python, Java, C++, MATLAB, HTML/CSS"
-      - label: Models & Datasets
-        details: "SMPL; Garment datasets published by Maria Korosteleva (ECCV 2024, NeurIPS 2021)"
-      - label: Libraries
-        details: "PyTorch, OpenGL, OpenCV, Scikit-Image, Pillow, Matplotlib, TensorFlow/Keras"
-      - label: Professional Tools
-        details: "Docker, GitHub, Maya, Adobe Premiere (Proficient); Blender, Adobe Photoshop, Unity (Familiar)"
-      - label: Operating Systems
-        details: "Linux/Unix, Windows, Android, Mac OS"
-
-    # ---- canonical: languages.liquid ----
-    Languages:
-      - name: Korean
-        summary: "Native speaker"
-      - name: English
-        summary: "Professional working proficiency"
+    # Keyed with a trailing space ("Languages ") so the CV renderer uses the generic
+    # "label: details" path instead of languages.liquid, which renders a stray space
+    # before the colon ("Korean :"). The heading still displays as "Languages".
+    "Languages ":
+      - label: Korean
+        details: "Native speaker"
+      - label: English
+        details: "Professional working proficiency"
