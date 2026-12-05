@@ -492,3 +492,27 @@ h2.bibliography {
 [data-theme="dark"] h2.bibliography {
   color: #cbd5e1 !important;
 }
+
+// "Bib" 토글로 펼쳐지는 BibTeX 블록: 깔끔한 카드 스타일 (라이트/다크 대응)
+.publications ol.bibliography li div.bibtex.hidden {
+  border: none;
+}
+.publications ol.bibliography li div.bibtex pre {
+  background: var(--global-card-bg-color);
+  border: 1px solid var(--global-divider-color);
+  border-left: 3px solid #005eb8;
+  border-radius: 8px;
+  padding: 14px 16px !important;
+  margin: 10px 0 2px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Courier New", monospace;
+  font-size: 0.8rem !important;
+  line-height: 1.55 !important;
+  color: var(--global-text-color);
+  overflow-x: auto;
+  white-space: pre;
+}
+.publications ol.bibliography li div.bibtex pre code {
+  background: none;
+  padding: 0;
+  color: inherit;
+}

@@ -64,11 +64,14 @@ cv_format: rendercv # options: rendercv, jsonresume
     font-weight: 700;
   }
 
-  /* Dark mode: unify the section title TEXT to the sky-blue theme accent
-     (#89cff0). The accent bars intentionally stay #005eb8. */
-  html[data-theme="dark"] .onepage-section h2.section-heading,
-  html[data-theme="dark"] #cv-view .post-header .post-title {
-    color: #89cff0;
+  /* Dark mode: color the section titles AND their accent bars #90caf9. */
+  html[data-theme="dark"] .onepage-section h2.section-heading {
+    color: #90caf9;
+    border-left-color: #90caf9;
+  }
+  html[data-theme="dark"] #cv-view .post-header .post-title { color: #90caf9; }
+  html[data-theme="dark"] #cv-view .post-header .post-title::before {
+    border-left-color: #90caf9;
   }
 
   /* Make the research-areas phrase in the About blurb a touch bolder. */
