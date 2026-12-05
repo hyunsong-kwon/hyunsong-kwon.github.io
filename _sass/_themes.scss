@@ -435,6 +435,10 @@
 #awards + .card .row > .text-center {
   padding-top: 0.15rem !important;
 }
+// Awards 연도 사각형: 가로로 조금 더 넓게 + 숫자 가운데 정렬
+#awards + .card .badge {
+  min-width: 82px !important;
+}
 
 // Work Experience 섹션 글자 크게
 #work-experience + .card .card-text {
@@ -485,7 +489,7 @@
 // 연도 그룹 헤딩(오른쪽에 표시됨): 굵게 + 어두운 회색
 h2.bibliography {
   font-weight: 700 !important;
-  color: #9ca3af !important; // 연한 회색
+  color: #cbd5e1 !important; // 더 연한 회색
 }
 
 // 다크모드에서는 밝은 회색으로
