@@ -64,14 +64,17 @@ cv_format: rendercv # options: rendercv, jsonresume
     font-weight: 700;
   }
 
-  /* Dark mode: color the section titles AND their accent bars #90caf9. */
+  /* Dark mode: only the accent BARS turn #90caf9; section title text keeps the
+     default theme color. */
   html[data-theme="dark"] .onepage-section h2.section-heading {
-    color: #90caf9;
     border-left-color: #90caf9;
   }
-  html[data-theme="dark"] #cv-view .post-header .post-title { color: #90caf9; }
   html[data-theme="dark"] #cv-view .post-header .post-title::before {
     border-left-color: #90caf9;
+  }
+  /* Dark mode: the page's top title (the name) turns #90caf9. */
+  html[data-theme="dark"] .hero-name {
+    color: #90caf9;
   }
 
   /* Make the research-areas phrase in the About blurb a touch bolder. */
