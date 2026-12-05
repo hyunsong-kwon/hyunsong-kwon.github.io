@@ -23,7 +23,7 @@ cv_format: rendercv # options: rendercv, jsonresume
     color: var(--global-text-color);
     margin-bottom: 1.5rem;
     padding-left: 0.65rem;
-    border-left: 5px solid #0047ab;
+    border-left: 5px solid #005eb8;
     line-height: 1.1;
   }
 
@@ -34,7 +34,7 @@ cv_format: rendercv # options: rendercv, jsonresume
     font-size: 2rem;
     letter-spacing: 0.04em;
     padding-left: 0.65rem;
-    border-left: 5px solid #0047ab;
+    border-left: 5px solid #005eb8;
   }
   #cv-view .post-header .post-title a.float-right { font-size: 2.6rem; }
 
@@ -60,7 +60,7 @@ cv_format: rendercv # options: rendercv, jsonresume
 
   /* Scrollspy: highlight the nav link for the section currently in view */
   #navbar a.nav-link.onepage-active {
-    color: var(--global-theme-color, #0064e0) !important;
+    color: #005eb8 !important;
     font-weight: 700;
   }
 </style>
