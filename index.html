@@ -68,9 +68,13 @@
   html[data-theme="dark"] #cv-view .post-header .post-title::before {
     border-left-color: #90caf9;
   }
-  /* Dark mode: the page's top title (the name) turns #90caf9. */
-  html[data-theme="dark"] .hero-name {
+  /* Dark mode: the top-left nav links (About, Publications, CV) turn #90caf9. */
+  html[data-theme="dark"] #navbar a.nav-link,
+  html[data-theme="dark"] #navbar .navbar-nav .nav-item.active > .nav-link {
     color: #90caf9;
+  }
+  html[data-theme="dark"] #navbar a.nav-link.onepage-active {
+    color: #90caf9 !important;
   }
 
   /* Make the research-areas phrase in the About blurb a touch bolder. */
