@@ -518,12 +518,12 @@
 // 왼쪽 논문 대표 figure: 기본 2/12 칸은 가로로 긴 teaser 에 너무 좁아서 넓힘
 @media (min-width: 576px) {
   .publications ol.bibliography li .row > .abbr {
-    flex: 0 0 28%;
-    max-width: 28%;
+    flex: 0 0 23%;
+    max-width: 23%;
   }
   .publications ol.bibliography li .row > .abbr + div {
-    flex: 0 0 72%;
-    max-width: 72%;
+    flex: 0 0 77%;
+    max-width: 77%;
   }
 }
 .publications ol.bibliography li .abbr figure {
@@ -540,18 +540,12 @@
   padding: 6px;
   box-sizing: border-box;
   background: #fff;
-  transition: filter 0.2s ease;
 }
 
-// 다크모드: 흰 figure 가 어두운 배경에서 튀지 않도록 밝기를 살짝 낮추고
-// (마우스를 올리면 원래 밝기로), 그림자 대신 아주 옅은 테두리로 경계만 잡아줌
+// 다크모드: 색은 원본 그대로 두고, 그림자 대신 아주 옅은 테두리로 경계만 잡아줌
 [data-theme="dark"] .publications ol.bibliography li .abbr .preview,
 [data-theme="dark"] .publications ol.bibliography li .abbr img {
-  filter: brightness(0.82);
   box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08) !important;
-}
-[data-theme="dark"] .publications ol.bibliography li .abbr img:hover {
-  filter: none;
 }
 
 // 상단 "publications" 페이지 제목: 굵게 (소문자 유지)
