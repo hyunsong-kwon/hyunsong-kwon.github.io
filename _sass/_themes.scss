@@ -497,7 +497,7 @@
   font-size: 0.82rem;
 }
 
-// 버튼 순서 고정: Paper → arXiv → Bib → 나머지(Website 등)
+// 버튼 순서 고정: Paper → arXiv → 나머지(Website 등) → Bib
 .publications .links {
   display: flex;
   flex-wrap: wrap;
@@ -518,8 +518,9 @@
 .publications .links a.btn[href*="arxiv.org"] {
   order: 2;
 }
+// Bib 은 링크가 아니라 펼침 토글이라 항상 맨 오른쪽
 .publications .links a.btn.bibtex {
-  order: 3;
+  order: 9;
 }
 
 .publications ol.bibliography li .abbr figure {
