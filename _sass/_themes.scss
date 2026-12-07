@@ -481,6 +481,37 @@
   font-size: 0.82rem;
 }
 
+// dblp 링크 버튼(DeepIron): al-folio 가 "HTML" 로 고정 렌더 → "DOI" 로 표시
+.publications .links a.btn[href*="dblp.org"] {
+  font-size: 0 !important;
+}
+.publications .links a.btn[href*="dblp.org"]::after {
+  content: "DOI";
+  font-size: 0.82rem;
+}
+
+// 왼쪽 논문 대표 figure: 기본 2/12 칸은 가로로 긴 teaser 에 너무 좁아서 넓힘
+@media (min-width: 576px) {
+  .publications ol.bibliography li .row > .abbr {
+    flex: 0 0 28%;
+    max-width: 28%;
+  }
+  .publications ol.bibliography li .row > .abbr + div {
+    flex: 0 0 72%;
+    max-width: 72%;
+  }
+}
+.publications ol.bibliography li .abbr figure {
+  margin: 0.35rem 0 0;
+}
+.publications ol.bibliography li .abbr .preview,
+.publications ol.bibliography li .abbr img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+}
+
 // 상단 "publications" 페이지 제목: 굵게 (소문자 유지)
 .post-header:has(+ article .publications) .post-title {
   font-weight: 800 !important;
