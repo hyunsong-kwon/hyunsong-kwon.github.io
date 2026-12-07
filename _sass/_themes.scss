@@ -526,6 +526,12 @@
 .publications ol.bibliography li .abbr figure {
   margin: 0.15rem 0 0;
 }
+
+// 논문 사이 간격: 기본 1rem(16px)은 썸네일끼리 너무 붙어 보여서 22px 로.
+// 테마의 같은 선택자 규칙이 이 파일보다 뒤에 로드되므로 body 를 붙여 우선순위를 높임.
+body .publications ol.bibliography li {
+  margin-bottom: 1.375rem;
+}
 // 왼쪽 논문 대표 figure: 기본 2/12 칸은 가로로 긴 teaser 에 너무 좁아서 넓힘
 @media (min-width: 576px) {
   .publications ol.bibliography li .row > .abbr {
