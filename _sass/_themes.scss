@@ -540,8 +540,18 @@
   padding: 6px;
   box-sizing: border-box;
   background: #fff;
-  border: 1px solid var(--global-divider-color);
-  box-shadow: none !important;
+  transition: filter 0.2s ease;
+}
+
+// 다크모드: 흰 figure 가 어두운 배경에서 튀지 않도록 밝기를 살짝 낮추고
+// (마우스를 올리면 원래 밝기로), 그림자 대신 아주 옅은 테두리로 경계만 잡아줌
+[data-theme="dark"] .publications ol.bibliography li .abbr .preview,
+[data-theme="dark"] .publications ol.bibliography li .abbr img {
+  filter: brightness(0.82);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08) !important;
+}
+[data-theme="dark"] .publications ol.bibliography li .abbr img:hover {
+  filter: none;
 }
 
 // 상단 "publications" 페이지 제목: 굵게 (소문자 유지)
