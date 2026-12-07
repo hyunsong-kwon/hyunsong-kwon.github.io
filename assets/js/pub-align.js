@@ -15,6 +15,10 @@
 
     var pad = "";
     var margin = "";
+    // Pin the figure to the top of the row (inline, so a stale cached stylesheet
+    // with align-items: center cannot re-center it when a panel opens).
+    var alignItems = desktop.matches ? "flex-start" : "";
+    if (row.style.alignItems !== alignItems) row.style.alignItems = alignItems;
     if (desktop.matches) {
       var headerH = links.getBoundingClientRect().bottom - title.getBoundingClientRect().top;
       var diff = fig.getBoundingClientRect().height - headerH;

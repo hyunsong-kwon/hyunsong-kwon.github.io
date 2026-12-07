@@ -18,4 +18,4 @@ nav_order: 2
 
 </div>
 
-<script src="{{ '/assets/js/pub-align.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/pub-align.js' | relative_url }}?v=2" defer></script>
