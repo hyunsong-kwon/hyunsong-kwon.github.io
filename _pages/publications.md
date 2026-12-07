@@ -17,3 +17,5 @@ nav_order: 2
 {% bibliography %}
 
 </div>
+
+<script src="{{ '/assets/js/pub-align.js' | relative_url }}" defer></script>

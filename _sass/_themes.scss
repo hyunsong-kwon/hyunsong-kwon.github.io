@@ -528,22 +528,17 @@
     flex: 0 0 77%;
     max-width: 77%;
   }
-  // 이미지와 오른쪽 글(제목~버튼)을 서로 세로 가운데 정렬
+  // 이미지와 오른쪽 글(제목~버튼)의 세로 가운데 정렬은 assets/js/pub-align.js 가
+  // 제목~버튼 높이만 기준으로 오프셋을 계산해 맞춤. CSS 의 align-items: center 를 쓰면
+  // Bib 을 펼치고 닫을 때 글 칸 높이가 바뀌면서 이미지가 위아래로 크게 움직이기 때문.
   .publications ol.bibliography li .row {
-    align-items: center;
+    align-items: flex-start;
   }
   .publications ol.bibliography li .row > .abbr {
     margin-bottom: 0;
   }
   .publications ol.bibliography li .abbr figure {
     margin: 0;
-  }
-  // Bib/Abs 를 펼치면 글 칸이 길어지므로 그때는 위쪽 정렬로 되돌려 이미지가 아래로 밀리지 않게 함
-  .publications ol.bibliography li .row:has(.hidden.open) {
-    align-items: flex-start;
-  }
-  .publications ol.bibliography li .row:has(.hidden.open) .abbr figure {
-    margin-top: 0.15rem;
   }
 }
 // 비율이 제각각인 figure 를 모두 같은 16:10 흰 프레임 안에 잘림 없이 맞춰 넣음

@@ -148,6 +148,7 @@ cv_format: rendercv # options: rendercv, jsonresume
   <div class="publications">
 {% bibliography %}
   </div>
+  <script src="{{ '/assets/js/pub-align.js' | relative_url }}" defer></script>
 </section>
 
 <!-- ===================== CV ===================== -->
