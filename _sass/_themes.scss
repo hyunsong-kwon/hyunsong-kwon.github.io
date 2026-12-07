@@ -482,19 +482,22 @@
 }
 
 // 논문 링크 버튼: DOI(doi.org · j-kosham 직링크) / HTML(diglib.eg.org) 버튼을 모두 "Paper" 로 표시
+// 사이트에 올린 PDF(bib 의 pdf 필드 → /assets/pdf/...) 버튼도 "PDF" 대신 "Paper" 로 표시
 .publications .links a.btn[href*="doi.org"],
 .publications .links a.btn[href*="j-kosham.or.kr"],
-.publications .links a.btn[href*="diglib.eg.org"] {
+.publications .links a.btn[href*="diglib.eg.org"],
+.publications .links a.btn[href*="/assets/pdf/"] {
   font-size: 0 !important;
 }
 .publications .links a.btn[href*="doi.org"]::after,
 .publications .links a.btn[href*="j-kosham.or.kr"]::after,
-.publications .links a.btn[href*="diglib.eg.org"]::after {
+.publications .links a.btn[href*="diglib.eg.org"]::after,
+.publications .links a.btn[href*="/assets/pdf/"]::after {
   content: "Paper";
   font-size: 0.82rem;
 }
 
-// 버튼 순서 고정: Paper → Bib → 나머지(Website 등)
+// 버튼 순서 고정: Paper → arXiv → Bib → 나머지(Website 등)
 .publications .links {
   display: flex;
   flex-wrap: wrap;
@@ -502,17 +505,21 @@
   gap: 0.35rem;
 }
 .publications .links a.btn {
-  order: 3;
+  order: 4;
   margin: 0 !important;
 }
 .publications .links a.btn[href*="doi.org"],
 .publications .links a.btn[href*="j-kosham.or.kr"],
 .publications .links a.btn[href*="diglib.eg.org"],
-.publications .links a.btn[href*="dbpia.co.kr"] {
+.publications .links a.btn[href*="dbpia.co.kr"],
+.publications .links a.btn[href*="/assets/pdf/"] {
   order: 1;
 }
-.publications .links a.btn.bibtex {
+.publications .links a.btn[href*="arxiv.org"] {
   order: 2;
+}
+.publications .links a.btn.bibtex {
+  order: 3;
 }
 
 .publications ol.bibliography li .abbr figure {
@@ -554,10 +561,14 @@
   background: #fff;
 }
 
-// 다크모드: 색은 원본 그대로 두고, 그림자 대신 아주 옅은 테두리로 경계만 잡아줌
+// 다크모드: 라이트모드와 같은 모양의 그림자(z-depth-1)를, 상단 hero-eyebrow
+// (Digital Garments | ...)와 같은 하늘색(#89cff0)으로. 검정 배경에서 보이도록 투명도는 더 높임.
 [data-theme="dark"] .publications ol.bibliography li .abbr .preview,
 [data-theme="dark"] .publications ol.bibliography li .abbr img {
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08) !important;
+  box-shadow:
+    0 2px 7px rgba(137, 207, 240, 0.6),
+    0 4px 16px rgba(137, 207, 240, 0.35),
+    -3px 3px 9px rgba(137, 207, 240, 0.3) !important; // 왼쪽만 살짝 더 퍼지게
 }
 
 // 상단 "publications" 페이지 제목: 굵게 (소문자 유지)
