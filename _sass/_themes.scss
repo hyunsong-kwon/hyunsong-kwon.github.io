@@ -515,6 +515,9 @@
   order: 2;
 }
 
+.publications ol.bibliography li .abbr figure {
+  margin: 0.15rem 0 0;
+}
 // 왼쪽 논문 대표 figure: 기본 2/12 칸은 가로로 긴 teaser 에 너무 좁아서 넓힘
 @media (min-width: 576px) {
   .publications ol.bibliography li .row > .abbr {
@@ -525,9 +528,23 @@
     flex: 0 0 77%;
     max-width: 77%;
   }
-}
-.publications ol.bibliography li .abbr figure {
-  margin: 0.15rem 0 0;
+  // 이미지와 오른쪽 글(제목~버튼)을 서로 세로 가운데 정렬
+  .publications ol.bibliography li .row {
+    align-items: center;
+  }
+  .publications ol.bibliography li .row > .abbr {
+    margin-bottom: 0;
+  }
+  .publications ol.bibliography li .abbr figure {
+    margin: 0;
+  }
+  // Bib/Abs 를 펼치면 글 칸이 길어지므로 그때는 위쪽 정렬로 되돌려 이미지가 아래로 밀리지 않게 함
+  .publications ol.bibliography li .row:has(.hidden.open) {
+    align-items: flex-start;
+  }
+  .publications ol.bibliography li .row:has(.hidden.open) .abbr figure {
+    margin-top: 0.15rem;
+  }
 }
 // 비율이 제각각인 figure 를 모두 같은 16:10 흰 프레임 안에 잘림 없이 맞춰 넣음
 .publications ol.bibliography li .abbr .preview,
