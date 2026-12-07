@@ -617,3 +617,89 @@ h2.bibliography {
   padding: 0;
   color: inherit;
 }
+// ============================================
+// 모바일 가독성 (데스크톱 레이아웃은 그대로)
+// ============================================
+
+// About: 글/사진 2단을 세로로 쌓음 (위의 flex-direction: row !important 를 이겨야 해서 !important)
+@media (max-width: 768px) {
+  // 순서: ABOUT 제목 → 사진 → 소개글/아이콘.
+  // .about-text 를 display: contents 로 풀어 제목·문단을 사진과 같은 flex 형제로 만든 뒤 order 로 배치.
+  .about-section {
+    flex-direction: column !important;
+    gap: 0;
+  }
+  .about-text {
+    display: contents;
+  }
+  .about-text > * {
+    order: 3;
+  }
+  .about-text > h2.section-heading {
+    order: 1;
+  }
+  .about-photo {
+    order: 2;
+    flex: none;
+    min-width: 0;
+    width: 100%;
+    max-width: 280px;
+    margin: 0 auto 1.75rem;
+  }
+  .about-photo img {
+    height: auto !important;
+  }
+}
+
+@media (max-width: 575.98px) {
+  // 상단 hero: 위아래 여백 줄이고, 키워드 줄이 자연스럽게 두 줄로 떨어지게
+  .custom-hero {
+    padding: 2rem 0.5rem 1.5rem;
+  }
+  .hero-eyebrow {
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    line-height: 1.7;
+  }
+  .hero-divider {
+    margin: 1rem 0 2rem;
+  }
+
+  // 화면 아래에 항상 떠 있는 footer 가 본문을 가리지 않도록 모바일에선 페이지 끝에만 표시
+  footer.fixed-bottom {
+    position: static;
+  }
+
+  // CV: 카드 패딩 + 목록 들여쓰기(40px) + 제목 margin 이 겹쳐 본문이 오른쪽으로 많이 밀림 → 정리
+  body .cv .card {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+  body .cv ul.list-group {
+    padding-left: 0 !important;
+  }
+  // Education 연도 배지: 데스크톱용 위치 보정(translate -15px, -5px)을 끄면 섹션 제목·항목 제목과
+  // 같은 세로선에 오고, Awards 와 같은 높이 간격이 됨
+  body .cv .date-column {
+    text-align: left !important;
+    transform: none;
+  }
+  body .cv .list-group-item .title {
+    margin-left: 0 !important;
+  }
+
+  // 연도 배지 ↔ 해당 글 간격 좁히기 (Education · Awards 공통)
+  //  - Education: 위치(location)를 지운 뒤에도 남는 빈 행 숨김
+  //  - 배지 셀 아래 패딩 제거
+  //  - 본문 칸의 mt-2(테마의 Tailwind layer 안 !important 라 덮어쓸 수 없음)는
+  //    배지 표에 음수 margin 을 줘서 상쇄
+  body .cv .date-column table.table-cv tr:has(p.location) {
+    display: none;
+  }
+  body .cv table.table-cv td {
+    padding-bottom: 0 !important;
+  }
+  body .cv .list-group-item table.table-cv {
+    margin-bottom: -3px !important;
+  }
+}
