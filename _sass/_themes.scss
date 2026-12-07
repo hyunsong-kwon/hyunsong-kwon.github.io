@@ -481,13 +481,38 @@
   font-size: 0.82rem;
 }
 
-// dblp 링크 버튼(DeepIron): al-folio 가 "HTML" 로 고정 렌더 → "DOI" 로 표시
-.publications .links a.btn[href*="dblp.org"] {
+// 논문 링크 버튼: DOI(doi.org · j-kosham 직링크) / HTML(diglib.eg.org) 버튼을 모두 "Paper" 로 표시
+.publications .links a.btn[href*="doi.org"],
+.publications .links a.btn[href*="j-kosham.or.kr"],
+.publications .links a.btn[href*="diglib.eg.org"] {
   font-size: 0 !important;
 }
-.publications .links a.btn[href*="dblp.org"]::after {
-  content: "DOI";
+.publications .links a.btn[href*="doi.org"]::after,
+.publications .links a.btn[href*="j-kosham.or.kr"]::after,
+.publications .links a.btn[href*="diglib.eg.org"]::after {
+  content: "Paper";
   font-size: 0.82rem;
+}
+
+// 버튼 순서 고정: Paper → Bib → 나머지(Website 등)
+.publications .links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+.publications .links a.btn {
+  order: 3;
+  margin: 0 !important;
+}
+.publications .links a.btn[href*="doi.org"],
+.publications .links a.btn[href*="j-kosham.or.kr"],
+.publications .links a.btn[href*="diglib.eg.org"],
+.publications .links a.btn[href*="dbpia.co.kr"] {
+  order: 1;
+}
+.publications .links a.btn.bibtex {
+  order: 2;
 }
 
 // 왼쪽 논문 대표 figure: 기본 2/12 칸은 가로로 긴 teaser 에 너무 좁아서 넓힘
@@ -504,12 +529,19 @@
 .publications ol.bibliography li .abbr figure {
   margin: 0.35rem 0 0;
 }
+// 비율이 제각각인 figure 를 모두 같은 16:10 흰 프레임 안에 잘림 없이 맞춰 넣음
 .publications ol.bibliography li .abbr .preview,
 .publications ol.bibliography li .abbr img {
   display: block;
   width: 100%;
   height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  padding: 6px;
+  box-sizing: border-box;
   background: #fff;
+  border: 1px solid var(--global-divider-color);
+  box-shadow: none !important;
 }
 
 // 상단 "publications" 페이지 제목: 굵게 (소문자 유지)
