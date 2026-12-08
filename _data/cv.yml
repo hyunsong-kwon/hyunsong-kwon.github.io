@@ -16,12 +16,12 @@ cv:
   sections:
     # ---- generic section (bullet) ----
     Research Interests:
-      - bullet: "Visual Computing (Computer Vision & Graphics), Digital Garments, Robotic Manipulation"
+      - bullet: "Computer Vision, Computer Graphics, 3D Vision and Geometry Processing, Digital Garments, Robotic Manipulation"
 
     # ---- canonical: education.liquid ----
     Education:
       - institution: Korea Advanced Institute of Science and Technology (KAIST)
-        area: Visual Computing
+        area: "Research Area: Visual Computing"
         studyType: Ph.D.
         start_date: 2023
         end_date: Present
@@ -29,7 +29,7 @@ cv:
           - "Advisor: Prof. Sung-Hee Lee"
 
       - institution: Korea Advanced Institute of Science and Technology (KAIST)
-        area: Visual Computing
+        area: "Research Area: Visual Computing"
         studyType: M.S.
         start_date: 2021
         end_date: 2023
@@ -46,7 +46,7 @@ cv:
 
     # ---- generic section (label / details) ----
     Work Experience:
-      - label: '<a href="https://www.timedocu.com/" target="_blank" rel="noopener">Researcher, softsangchu inc.</a>'
+      - label: '<a href="https://www.timedocu.com/" target="_blank" rel="noopener">Research Engineer, softsangchu inc.</a>'
         details: "2017 - 2020"
 
     # ---- canonical: projects.liquid ----
@@ -68,14 +68,14 @@ cv:
 
     # ---- canonical: awards.liquid ----
     Awards:
-      - title: National Outstanding Scholarship Student (Engineering), Korea Scholarship Foundation
+      - title: National Excellence Scholarship (Science and Engineering), Korea Student Aid Foundation (KOSAF)
         date: 2019
-        summary: "Awarded only to the top two students (2019 - 2020)."
+        summary: "Awarded to the top two students in the department (2019 - 2020)."
 
       - title: 2020 CNU Engineering Fair, Grand Prize Winner
         date: 2020
 
-      - title: Korean Venture Business Women's Association Prize, 2020 Creative Comprehensive Design Competition
+      - title: Korea Venture Business Women's Association Prize, 2020 Creative Comprehensive Design Competition
         date: 2020
 
       - title: Excellent Prize, 2020 Creative Software Contest Creative Works Competition

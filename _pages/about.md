@@ -86,9 +86,9 @@ cv_format: rendercv # options: rendercv, jsonresume
 <section id="about-view" class="onepage-section">
 
 <div class="custom-hero">
-  <p class="hero-eyebrow"> Digital Garments | Visual Computing | Robotics </p>
+  <p class="hero-eyebrow"> Computer Vision | Computer Graphics | Robotics </p>
   <h1 class="hero-name">HYUN-SONG KWON</h1>
-  <p class="hero-subtitle">Ph.D. Student from KAIST.</p>
+  <p class="hero-subtitle">Ph.D. Student at KAIST.</p>
 </div>
 
 <hr class="hero-divider" />
